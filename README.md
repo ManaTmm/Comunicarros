@@ -155,3 +155,7 @@ O Comunicarros também é um projeto de aprendizado e portfólio, desenvolvido p
 > O Comunicarros é um projeto independente que ainda está em fase de desenvolvimento. Algumas funcionalidades estão incompletas ou ainda não foram implementadas.
 >
 > Este repositório documenta o progresso do projeto, incluindo sua estrutura, implementação e evolução ao longo do desenvolvimento.
+
+## Licença
+
+Copyright (c) 2027 Daniel Kaizer Alves (`@ManaTmm`). Todos os direitos reservados — permissão concedida **apenas para uso** (vedada cópia, modificação ou redistribuição sem autorização prévia por escrito). Consulte **[LICENSE](LICENSE)**.
